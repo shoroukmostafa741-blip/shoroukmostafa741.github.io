@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Add Course</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="my-courses.html">My Courses</a>
+    <a href="add-course.html">Add Course</a>
+    <a href="contact-us.html">Contact Us</a>
+</nav>
+<main>
+    <form action="/action_page.php">
+      <label for="courses">Courses</label>
+       <select id="courses" name="courses">
+         <option value="information technology">Information Technology</option>
+         <option value="programming language">Programming Language</option>
+         <option value="operating system">Operating System</option>
+         <option value="information system>Information System</option>
+         <option value="data structure">Data Structure</option>
+       </select>
+       <input type="submit">
+    </form>
+<br>
+    <form action="/action_page.php">
+      <label for="instructors">Instructor:</label>
+       <select id="instructors" name="istructors">
+         <option value="aya">Aya</option>
+         <option value="sara">Sara</option>
+         <option value="ahmed">Ahmed</option>
+         <option value="mona">Mona</option>
+         <option value="omar">Omar</option>
+       </select> 
+       <input type="submit">
+    </form>    
+<br>
+        <label>Credits:</label>
+        <input type="number">
+<br><br>
+        <label>Notes:</label>
+        <textarea></textarea>
+
+        <button type="submit">Add</button>
+    </form>
+</main>
+
+</body>
+</html>
